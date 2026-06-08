@@ -1,0 +1,16 @@
+{
+  "name": "studysonic-proxy",
+  "version": "1.0.0",
+  "description": "StudySonic backend proxy – shared Groq key for all users",
+  "main": "index.js",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.18.2"
+  }
+}
